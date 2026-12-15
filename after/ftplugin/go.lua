@@ -1,5 +1,7 @@
-vim.opt_local.commentstring = '//%s'
-vim.opt_local.expandtab = false
-vim.opt_local.shiftwidth = 4
-vim.opt_local.softtabstop = 4
-vim.opt_local.tabstop = 4
+-- Go 使用 Tab 缩进，显示宽度和每级缩进均为 4 列。
+vim.bo.expandtab = false
+vim.bo.tabstop = 4
+vim.bo.shiftwidth = 4
+vim.bo.softtabstop = 0
+
+vim.b.undo_ftplugin = (vim.b.undo_ftplugin or "") .. " | setlocal expandtab< tabstop< shiftwidth< softtabstop<"
